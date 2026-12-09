@@ -1,0 +1,24 @@
+{
+  "name": "m04-typescript-toolkit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "M04 lab: the M02 async toolkit ported to strict TypeScript, plus Task domain types and a Result<T, E> union",
+  "type": "module",
+  "engines": {
+    "node": ">=24 <25"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "verify": "tsx src/checks.ts",
+    "start": "tsx src/main.ts",
+    "strip": "node src/main.ts"
+  },
+  "devDependencies": {
+    "@types/node": "24.19.2",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true
+  }
+}
